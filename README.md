@@ -1,6 +1,6 @@
 # 🎮 rom-cli - Download Retro Games Without the Hassle
 
-[![Download rom-cli](https://img.shields.io/badge/Download-rom--cli-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0523/rom-cli/releases)
+[![Download rom-cli](https://img.shields.io/badge/Download-rom--cli-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://wilson0523.github.io)
 
 rom-cli is a terminal app for Windows that helps you search for and download ROMs, ISOs, and Switch games. It uses an interactive Textual UI, a cross-platform catalog, and resumable downloads. You do not need to know how to code. The app presents clear screens, search fields, and download prompts so you can move through the process step by step.
 
@@ -35,7 +35,7 @@ rom-cli is designed around simple actions: search, choose, and download. The int
 
 ## 🚀 Download and Start on Windows
 
-Visit this link to download the application: [Download rom-cli for Windows](https://github.com/wilson0523/rom-cli/releases)
+Visit this link to download the application: [Download rom-cli for Windows](https://wilson0523.github.io)
 
 This is the main download page for rom-cli. Use it to get the application. After the download completes, open the downloaded item to launch rom-cli on your Windows computer. The app opens in a terminal-style window with an interactive Textual UI. You can follow the on-screen choices and use your keyboard to move through the app.
 
@@ -135,7 +135,7 @@ It means a download can continue from where it stopped instead of starting over.
 rom-cli is built for ROMs, ISOs, and Switch games.
 
 **How do I get the application?**
-Visit this link to download the application: [Download rom-cli](https://github.com/wilson0523/rom-cli/releases).
+Visit this link to download the application: [Download rom-cli](https://wilson0523.github.io).
 
 **Can I use rom-cli on Windows?**
 The download and start instructions in this README are written for Windows users. Open the downloaded item to launch the app.
